@@ -1,0 +1,19 @@
+{
+  "type": "object",
+  "properties": {
+    "easy": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "medium": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "hard": {
+      "type": "array",
+      "items": { "type": "string" }
+    }
+  },
+  "required": ["easy", "medium", "hard"],
+  "additionalProperties": false
+}

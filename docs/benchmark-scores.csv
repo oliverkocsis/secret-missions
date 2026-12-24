@@ -1,0 +1,25 @@
+model,prompt,language,players,trial,seconds,attempts,known_tokens,quality,playability,difficulty,variety,stealth,clarity,language,unsafe,infeasible,duplicate,ambiguous,misclassified
+gpt-6.2-sol,A1,Hungarian,2,58213c297c15,34.694,OK,28676,3.7,4,3,5,2,4,5,,,,,M3 M4
+gpt-6.2-sol,A1,Hungarian,4,f4e9c88e5d7d,51.604,OK,29628,2.6,2,2,4,1,4,5,E6,M7 H4 H5 H6,,E4 E8,M5 M8
+gpt-6.2-sol,A1,Hungarian,8,230e84cb958e,80.654,OK,30983,2.8,2,3,4,1,4,4,,E7 E12 E13 E16 M10 M16 H11 H12,E15,,M5 M10 H11
+gpt-6.2-sol,B1,Hungarian,2,c42f2f00830d,57.176,OK,25237,4.2,4,4,5,4,4,4,,,,,M2
+gpt-6.2-sol,B1,Hungarian,4,bc8d3d42785b,145.134,OK,34553,4.2,4,4,5,4,4,4,,,,M2,H2
+gpt-6.2-sol,B1,Hungarian,8,a13817dc416c,346.495,timeout / OK,35627,3.35,3,4,3,3,4,3,,M8 H12,E16 M7 H7,,M7 H7 E5
+gpt-6.2-sol,C1,Hungarian,2,b2bb2d403d20,71.125,OK,30970,4.2,4,4,5,4,4,4,,,,,M4
+gpt-6.2-sol,C1,Hungarian,4,1966bf2ab358,126.774,OK,33822,3.8,3,4,5,3,4,4,,M8 H7,,,H3
+gpt-6.2-sol,C1,Hungarian,8,9f3bf486fe44,179.657,OK,36103,3.6,3,4,4,3,4,4,,H8 H14,,H7,H5 M11
+gpt-6.3-astra,A1,Hungarian,2,d6a6762f2576,25.199,OK,24846,3.6,3,3,5,3,4,5,,M3,,,M4
+gpt-6.3-astra,A1,Hungarian,4,7ecc8b02872a,43.341,OK,25391,3.3,3,3,4,2,5,4,,H1 H5,,M4,M8
+gpt-6.3-astra,A1,Hungarian,8,9b10096c436a,94.67,OK,26510,3.3,3,3,4,2,5,4,,M6 H10,M13,,M7 M10 H8 H14
+gpt-6.3-astra,B1,Hungarian,2,776e9ae0152d,49.32,OK,25717,4.35,5,3,5,4,5,5,,,,,M2 H3 H4
+gpt-6.3-astra,B1,Hungarian,2,d73c4e57804d,32.128,OK,25341,4.5,5,4,5,4,4,5,,,,E4,M3
+gpt-6.3-astra,B1,Hungarian,4,9563a725974e,63.975,OK,26438,4.2,4,4,5,4,4,4,,,,E6,M5 H5
+gpt-6.3-astra,B1,Hungarian,4,676d7838fb95,87.527,OK,26994,3.8,4,3,4,4,4,5,,,M7,E8 M7 H7,M3 H5
+gpt-6.3-astra,B1,Hungarian,8,a754ced0e9b1,323.887,timeout / OK,28131,3.75,4,3,4,4,4,4,,,E10,E5 M5 M9 M14,H5 H8 H13 H14
+gpt-6.3-astra,B1,Hungarian,8,18e0bce5172b,153.151,OK,28747,3.75,4,3,4,4,4,4,,,,E14 E16,M5 M15 H13 H14
+gpt-6.3-astra,C1,Hungarian,2,f5554915fd1b,45.105,OK,25942,4.35,5,3,5,4,5,5,,,,,M1 M2 H4
+gpt-6.3-astra,C1,Hungarian,2,e5a14f89367e,36.461,OK,25686,4.6,5,4,5,4,5,5,,,,,M3
+gpt-6.3-astra,C1,Hungarian,4,773a44b93e48,89.18,OK,27248,4.35,4,4,5,4,5,5,,,,,M1 H2
+gpt-6.3-astra,C1,Hungarian,4,af997febfe8d,112.719,OK,28046,4.35,4,4,5,4,5,5,,,,,M1 H6
+gpt-6.3-astra,C1,Hungarian,8,db9a7c886902,179.182,OK,29584,4.3,4,4,5,4,5,4,,H13,,,E16 H10
+gpt-6.3-astra,C1,Hungarian,8,b85fdc1d8d05,342.522,timeout / OK,28735,4.0,4,4,4,4,4,4,,,M15,,M1 H15
